@@ -1,0 +1,42 @@
+@import "tailwindcss";
+
+@theme {
+  --color-paper: #f7f4fc;
+  --color-ink: #1a0b36;
+  --color-muted: #5b5074;
+  --color-line: #e2daf0;
+  --color-indigo: #35136f;
+  --color-indigo-soft: #efe8fc;
+  --color-marigold: #ffd9c4;
+  --color-record: #c9342b;
+  --color-leaf: #17694f;
+  --font-display: "Sora Variable", sans-serif;
+  --font-sans: "Manrope Variable", system-ui, sans-serif;
+  --font-mono: ui-monospace, "SF Mono", Menlo, monospace;
+}
+
+body {
+  @apply bg-paper text-ink font-sans antialiased;
+}
+h1,
+h2,
+h3 {
+  @apply font-display tracking-tight;
+}
+:focus-visible {
+  outline: 3px solid #9b5cf6;
+  outline-offset: 2px;
+}
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation: none !important;
+    transition: none !important;
+  }
+}
+
+
+[lang="yo"] {
+  font-family: system-ui, sans-serif;
+}
