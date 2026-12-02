@@ -10,7 +10,7 @@ const isSupportedLanguage = (value: string): value is SupportedLanguage =>
   value === "english" || value === "pidgin" || value === "yoruba";
 
 const data = JSON.parse(
-  readFileSync(new URL("../prompts.json", import.meta.url), "utf8"),
+  readFileSync(new URL("../data/prompts.json", import.meta.url), "utf8"),
 ) as PromptFile;
 
 export const promptIds = new Set(
