@@ -5,7 +5,6 @@ import { Link, navigate } from '../lib/router.jsx'
 import { speakerToken } from '../lib/storage.js'
 import { Button, Card, ErrorNote, Page, buttonClass } from '../components/ui.jsx'
 
-// Bump this whenever the wording below changes, so the server records what each person agreed to.
 export const CONSENT_VERSION = '2026-12-01'
 const LANGUAGES = [['english', 'English'], ['pidgin', 'Pidgin'], ['yoruba', 'Yoruba']]
 const CHOICES = [
@@ -91,3 +90,4 @@ export default function Consent() {
     </Page>
   )
 }
+
