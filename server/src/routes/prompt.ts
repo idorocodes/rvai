@@ -2,7 +2,7 @@ import { readFileSync } from "node:fs";
 import { Request, Response } from "express";
 import { Prompt } from "../types.js"; 
 
-type SupportedLanguage = Prompt["language"];
+type SupportedLanguage = 'english' | 'pidgin' | 'yoruba'
 type RawPrompt = Omit<Prompt, "language">;
 type PromptFile = Partial<Record<SupportedLanguage, RawPrompt[]>>;
 

@@ -1,7 +1,7 @@
  import crypto from 'node:crypto'
 import type { NextFunction, Request, Response } from 'express'
 import { db } from './db.js'
-import { fail } from './lib/http.js'
+
 
 export interface SpeakerRow {
   id: string
@@ -120,6 +120,11 @@ function verify(token: string): boolean {
   }
 }
 
+
+
+export function fail(res: Response, status: number, message: string): void {
+  res.status(status).json({ error: { message } })
+}
 export function requireAdmin(req: Request, res: Response, next: NextFunction): void {
   const header = req.header('authorization') ?? ''
   const token = header.startsWith('Bearer ') ? header.slice(7).trim() : ''
