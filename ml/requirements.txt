@@ -1,0 +1,21 @@
+# Core
+numpy
+pandas
+scipy
+scikit-learn
+joblib
+matplotlib
+
+# Audio
+librosa
+soundfile
+praat-parselmouth
+
+torch
+torchaudio
+transformers
+
+
+fastapi
+uvicorn
+python-multipart

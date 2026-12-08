@@ -27,9 +27,7 @@ export function Page({ title, intro, wide, children }) {
       <div className="mt-8">{children}</div>
       </div>
     </div>
-  )
-}
-
+  )}
 export function Card({ className = '', ...props }) {
   return <div {...props} className={`rounded-3xl border border-line bg-white p-6 ${className}`} />
 }
